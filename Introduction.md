@@ -1,3 +1,9 @@
+### References
+
+[1] [Introduction to Computational Advertising, Stanford](https://web.stanford.edu/class/msande239/lectures-2011/Lecture%2001%20Intro.pdf)
+
+---
+
 ### What is computational advertising?
 
 `Find the "best match" between a given user in a given context and a suitable advertisement.`
