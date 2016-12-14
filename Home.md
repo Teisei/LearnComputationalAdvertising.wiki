@@ -85,3 +85,11 @@
 
 1. 附录A 主要术语与缩写索引
 2. 参考文献
+
+---
+
+### Extending Readings
+
+[1] [Ribeiro-Neto et al. SIGIR 2005] 
+[2] [Broder et al. SIGIR2007] 
+[3] [Broder et al. CIKM2008]
