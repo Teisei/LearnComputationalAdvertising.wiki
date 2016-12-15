@@ -1,7 +1,9 @@
 ### References
 
 [1] [Introduction to Computational Advertising, Stanford](https://web.stanford.edu/class/msande239/lectures-2011/Lecture%2001%20Intro.pdf)
+
 [2] [网易云课堂：《计算广告学》，刘鹏](http://study.163.com/course/introduction.htm?courseId=321007#/courseDetail)
+
 [3] [MS&E 239: Introduction to Computational Advertising, Stanford University](https://web.stanford.edu/class/msande239/)
 
 ---
