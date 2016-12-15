@@ -37,22 +37,91 @@ User          | ~             | ~           | yes, useful      | no, bad experie
 
 <br>
 
-### Balance => Optimization
+### Balance
+
+##### Optimization
 
 `Utility = α * UtilityAdvertiser + β * UtilityUser + γ * UtilitySE`
 
 where `α + β + γ = 1`
 
-### Utility - more pragmatic view
+##### Utility - more pragmatic view
 
-### Why do it this way?
+##### Why do it this way?
+
+<br>
+<br>
+
+### Concepts
+
+- Types of `Web Queries`
+
+    1. Informational: want to learn about sth;
+    2. Navigational: want to go to that page;
+    3. Transactional: want to do sth.
+
+- Components of `Textual Ads`
+
+    1. Visible: Title, Creative, Display URL;
+    2. Invisible: Bid phrase, Bid.
+
+- Relationship between `Ads` and `Query`
+    1. Ads satisfy directly the intent of the query + sth not directly specified.
+
+- Types of `Landing Pages`
+    1. Category(37.5%): Landing page captures the broad category of the query;
+    2. Search Transfer(26%): Land on dynamically generated search results on the advertiser's web page;
+    3. Home page(25%): Land on advertise's home page;
+    4. Other(11.5%): Land on promotions and forms.
+
+<br>
+<br>
+
+
+
+
+
+
+
+---
+
+# Ad Selection
+
+### Match Types and Challenges
+
+Type             | Description | 
+---              | --- 
+`Exact match`    | The advertiser bid on that specific query a certain amount | 
+`Advanced match` | The advertiser did not bid on that specific keyword, but the query is deemed of interest to the advertiser. 
+
+`Advanced match` is better, advertiser usually opt-in to subscribe to it:
+1. Advertisers need volume;
+2. Search engine needs revenue;
+3. Users need relevance! 
+
+### Implementation
+
+### Phased selection
+
+### Reactive vs predictive
+
+### Data used
 
 <br>
 <br>
 
 ---
 
-# Web Queries
+# Query Rewriting
 
+### Typical query rewriting workflow
 
+### Related topics
 
+### Query Rewriting using Web Search Logs
+
+### Clicks graphs and random walks for query rewrite generation
+
+### Online query rewriting
+
+### Query fragment rewriting
