@@ -1,3 +1,9 @@
+# References
+
+[1] [Computational Advertising: Lecture 3, Sponsored search 1](https://web.stanford.edu/class/msande239/lectures-2011/Lecture%2003%20Sponsored%20Search%201%202011.pdf) <br>
+
+---
+
 # Sponsored Search
 
 ### Three participants:
@@ -37,9 +43,16 @@ User          | ~             | ~           | yes, useful      | no, bad experie
 
 where `α + β + γ = 1`
 
+### Utility - more pragmatic view
+
+### Why do it this way?
+
+<br>
+<br>
 
 ---
 
+# Web Queries
 
 
 
