@@ -89,17 +89,32 @@ where `α + β + γ = 1`
 
 ### Match Types and Challenges
 
-Type             | Description | 
----              | --- 
-`Exact match`    | The advertiser bid on that specific query a certain amount | 
-`Advanced match` | The advertiser did not bid on that specific keyword, but the query is deemed of interest to the advertiser. 
+##### Exact Match
 
-`Advanced match` is better, advertiser usually opt-in to subscribe to it:
-1. Advertisers need volume;
-2. Search engine needs revenue;
-3. Users need relevance! 
+`Exact match` is what the advertiser bid on that specific query a certain amount;
 
-### Implementation
+1. Example query: "Miele dishwashers"
+    - singular: Miele dishwasher;
+    - misspelling: Meile dishwashers;
+    - re-order, noise word: Dishwashers by Miele.
+2. Choose which exact match?
+    - Vary quality
+    - Suitable location
+    - More suitable ads
+    - Budget drain
+    - Economic considerations
+3. Implementation: lookup and ordering in Database;
+
+##### Advanced Match
+
+The advertiser did not bid on that specific keyword, but the query is deemed of interest to the advertiser. 
+
+1. Reason for `Advanced match` is better, advertiser usually opt-in to subscribe to it:
+    - Advertisers need volume;
+    - Search engine needs revenue;
+    - Users need relevance! 
+2. Implementation: IR approach
+
 
 ### Phased selection
 
