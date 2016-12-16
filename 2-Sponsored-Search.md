@@ -118,9 +118,37 @@ The advertiser did not bid on that specific keyword, but the query is deemed of 
 
 ### Phased selection
 
-### Reactive vs predictive
+##### Two Phases
 
-### Data used
+1. Ad Retrieval: select a small set from large search space;
+2. Ad Reordering: calculate with more data and more complex calculation.
+
+##### Two Types of Reordering
+
+1. Reactive: choose one, see, predict preformance;
+2. Predictive: select features, train model, predict performance.
+
+##### Indication of Success
+
+1. Relevance data
+    - Limited editorial resources
+    - Editors require precise instruction
+    - How to deal with multiple dimensions?
+    - Editors cannot understand every domain and every user need
+2. Click data
+    - Higher volume - might need sampling
+    - Binary (click / no click)
+    - CTR usually very low
+    - People do not click  on ads even when they are relevant
+    - Much more noise
+
+### Data
+
+1. Query sessions;
+2. Users;
+3. Queries;
+4. Ads;
+5. Web pages.
 
 <br>
 <br>
