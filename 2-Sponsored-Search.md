@@ -174,22 +174,23 @@ The advertiser did not bid on that specific keyword, but the query is deemed of 
 
 ### Query Rewriting using Web Search Logs
 
-1. Find query stream / session boundaries;
+Use the knowledge of the users to generate rewrites.
+
+1. Find query stream / session boundaries
     - Split by time period;
     - labeling, similarity, Machine Learning.
-2. Identify suitable queries for rewriting
-    - Different types;
-    - Enough instances.
-3. Statistics
+2. Types
     - switch tasks;
     - insertions, substitutions, deletions;
     - spell correction， mixture, specialization, generalization, other.
-4. Probability of determining rewrites
-    - Determine if `p(rw|q) >> p(rw)`
-    - `p(rw|q) = p(rw, q) / p(q)`
+3. Probability of determining rewrites
+    - Determine if `p(rw|q) >> p(rw)`;
+    - `p(rw|q) = p(rw, q) / p(q)`;
     - Maximum likelihood, frequency in the training data, other statistical tests.
 
 ### Clicks graphs and random walks for query rewrite generation
+
+
 
 ### Online query rewriting
 
