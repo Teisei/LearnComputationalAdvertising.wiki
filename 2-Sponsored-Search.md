@@ -103,7 +103,6 @@ where `α + β + γ = 1`
     - More suitable ads
     - Budget drain
     - Economic considerations
-3. Implementation: lookup and ordering in Database;
 
 ##### Advanced Match
 
@@ -113,8 +112,11 @@ The advertiser did not bid on that specific keyword, but the query is deemed of 
     - Advertisers need volume;
     - Search engine needs revenue;
     - Users need relevance! 
-2. Implementation: IR approach
 
+##### Implementation
+
+1. Lookup and ordering in Database;
+2. IR approach.
 
 ### Phased selection
 
@@ -160,6 +162,14 @@ The advertiser did not bid on that specific keyword, but the query is deemed of 
 ### Typical query rewriting workflow
 
 ### Related topics
+
+1. Guessing keywords for advertiser is risky
+    - 
+    - what to charge
+2. Semi-automatic approach
+    - Propose rewrites;
+    - Let them choose;
+    - Advertiser determines the bid.
 
 ### Query Rewriting using Web Search Logs
 
