@@ -170,8 +170,24 @@ The advertiser did not bid on that specific keyword, but the query is deemed of 
     - Propose rewrites;
     - Let them choose;
     - Advertiser determines the bid.
+3. Reading List: see in Stanford course slides.
 
 ### Query Rewriting using Web Search Logs
+
+1. Find query stream / session boundaries;
+    - Split by time period;
+    - labeling, similarity, Machine Learning.
+2. Identify suitable queries for rewriting
+    - Different types;
+    - Enough instances.
+3. Statistics
+    - switch tasks;
+    - insertions, substitutions, deletions;
+    - spell correction， mixture, specialization, generalization, other.
+4. Probability of determining rewrites
+    - Determine if `p(rw|q) >> p(rw)`
+    - `p(rw|q) = p(rw, q) / p(q)`
+    - Maximum likelihood, frequency in the training data, other statistical tests.
 
 ### Clicks graphs and random walks for query rewrite generation
 
