@@ -190,6 +190,14 @@ Use the knowledge of the users to generate rewrites.
 
 ### Clicks graphs and random walks for query rewrite generation
 
+1. Definition
+    - bipartite graph: Node(queries, ads), Edge(query-ad);
+    - Edge weight: unweighted, clicks, CTR;
+    - Target: compute similarity between query pairs.
+
+2. Algo: SimiRank
+    - Two queries are similar if they are connected to similar ads;
+    - Two ads are similar if they are connected to similar queries.
 
 
 ### Online query rewriting
