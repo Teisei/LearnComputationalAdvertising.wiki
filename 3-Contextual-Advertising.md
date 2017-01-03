@@ -50,6 +50,19 @@ Text intentional|more|less
 
 # Content Match Ad Selection
 
+### Two main implementation strategies
+
+- Phrase extraction
+    1. Extract phrases from the page;
+    2. Use these phrases to select ads.
+- IR approach
+    1. Treat CM as a document similarity problem.
+
+### Key Information Retrieval Concepts
+
+
+    
+
 <br>
 
 ---
