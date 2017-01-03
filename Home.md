@@ -1,18 +1,18 @@
+# 参考
 
-# [Stanford University: MS&E 239: Introduction to Computational Advertising](https://web.stanford.edu/class/msande239/)
-
-1. [Introduction](1-Introduction)
-2. [Sponsored Search](2-Sponsored-Search)
-3. [Contextual Advertising)(3-Contextual-Advertising)
+[1] [《计算广告 互联网商业变现的市场与技术》 刘鹏,王超](https://www.amazon.cn/%E8%AE%A1%E7%AE%97%E5%B9%BF%E5%91%8A-%E4%BA%92%E8%81%94%E7%BD%91%E5%95%86%E4%B8%9A%E5%8F%98%E7%8E%B0%E7%9A%84%E5%B8%82%E5%9C%BA%E4%B8%8E%E6%8A%80%E6%9C%AF-%E5%88%98%E9%B9%8F/dp/B017CW7IC6/ref=sr_1_1?s=books&ie=UTF8&qid=1481684442&sr=1-1&keywords=%E8%AE%A1%E7%AE%97%E5%B9%BF%E5%91%8A%E5%AD%A6)
+[2] [Stanford University: MS&E 239: Introduction to Computational Advertising](https://web.stanford.edu/class/msande239/)
 
 <br>
 
 ---
 
+# Introduction to Computational Advertising
 
-# 参考
+1. [Introduction](1-Introduction)
+2. [Sponsored Search](2-Sponsored-Search)
+3. [Contextual Advertising)(3-Contextual-Advertising)
 
-[1] [《计算广告 互联网商业变现的市场与技术》 刘鹏,王超](https://www.amazon.cn/%E8%AE%A1%E7%AE%97%E5%B9%BF%E5%91%8A-%E4%BA%92%E8%81%94%E7%BD%91%E5%95%86%E4%B8%9A%E5%8F%98%E7%8E%B0%E7%9A%84%E5%B8%82%E5%9C%BA%E4%B8%8E%E6%8A%80%E6%9C%AF-%E5%88%98%E9%B9%8F/dp/B017CW7IC6/ref=sr_1_1?s=books&ie=UTF8&qid=1481684442&sr=1-1&keywords=%E8%AE%A1%E7%AE%97%E5%B9%BF%E5%91%8A%E5%AD%A6)
 
 <br>
 
