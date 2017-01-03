@@ -86,12 +86,27 @@ cosine similarity, dot product
 
 ##### System Architecture
 
-    0. Input: Web page;
-    1. Preprocessor: process html text;
-    2. Candidate Selector: generate candidates;
-    3. Classifier: score the candidates;
-    4. Postprocessor: score -> probability;
-    5. Output: bid phrases.
+0. Input: Web page;
+1. Preprocessor: process html text;
+2. Candidate Selector: generate candidates;
+3. Classifier: score the candidates;
+4. Postprocessor: score -> probability;
+5. Output: bid phrases.
+
+##### Candidate Selection
+
+##### Classifier
+
+##### Features
+
+##### Experiments
+
+1. Data
+2. Measuring quality
+3. Results
+4. Feature importance
+
+##### Conclusion
 
 
 ### Case Studies
