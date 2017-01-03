@@ -11,7 +11,7 @@
 
 1. [Introduction](1-Introduction)
 2. [Sponsored Search](2-Sponsored-Search)
-3. [Contextual Advertising)(3-Contextual-Advertising)
+3. [Contextual Advertising](3-Contextual-Advertising)
 
 
 <br>
