@@ -12,6 +12,11 @@
 1. [Introduction](1-Introduction)
 2. [Sponsored Search](2-Sponsored-Search)
 3. [Contextual Advertising](3-Contextual-Advertising)
+4. [Display Advertising 1]()
+5. [Display Advertising 2]()
+6. [Targeting]()
+7. [Recommender Systems]()
+8. [Mobile, video, and other emerging formats]()
 
 
 <br>
