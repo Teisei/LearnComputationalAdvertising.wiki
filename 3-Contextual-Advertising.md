@@ -1,14 +1,14 @@
 # Content Match Basics
 
 	[Web Publishers]          [Advertisers]
-                -                      -
-                  -                  -
-                    -              -
-                      [Web Network]
-                            -
-                             -
-                              -
-                           [Users]
+           -                      -
+             -                  -
+               -              -
+                 [Web Network]
+                       -
+                        -
+                         -
+                      [Users]
                   
 <br>
 
