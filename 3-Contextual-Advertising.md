@@ -30,6 +30,18 @@ Text size|less|more
 Text focused|more|less
 Text intentional|more|less
 
+### The Challenges
+
+1. Very thin margin business;
+2. CTR very low – orders of magnitude, ranges in ranges 0.001-0.1%;
+3. Higher CTR variance;
+4. Lower conversions – less of a clear intent;
+5. High volume - many page views per day;
+6. More difficult ad placement – not as intentional as search and more difficult for the advertisers to help;
+7. Lower earnings: 1) lower bids 2) share revenue with the publisher;
+8. Other benefits: User tracking.
+
+
 
 
 <br>
