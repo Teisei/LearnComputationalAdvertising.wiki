@@ -17,7 +17,20 @@
                         -
                          -
                       [Users]
-                  
+
+### Relationship with Sponsored Search
+
+Type|Sponsored Search|Contextual Advertising
+---|---|---
+Main goal|increase volume|same
+Ad type|same|same
+Coverage||100%
+Leading role||publisher
+Text size|less|more
+Text focused|more|less
+Text intentional|more|less
+
+
 
 <br>
 
