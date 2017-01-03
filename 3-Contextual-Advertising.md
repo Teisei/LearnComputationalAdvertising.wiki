@@ -79,6 +79,14 @@ cosine similarity, dot product
 - Precision: fraction of retrieved documents that are relevant;
 - Recall: proportion of relevant documents (ads) in the retrieved documents.
 
+
+
+<br>
+
+---
+
+# Case Studies
+
 ### Phrase Extraction for Contextual Advertising
 
 - Reference: Finding Advertising Keywords on Web Pages. Wen-tau Yih et al. In Proc. of WWW 2006
@@ -108,8 +116,17 @@ cosine similarity, dot product
 
 ##### Conclusion
 
+### IR Methods for content match and retrieval
 
-### Case Studies
+- Reference: Impedance coupling in content-targeted advertising. Ribeiro-Neto et al. SIGIR 2005.
+
+
+
+<br>
+
+---
+
+# Reading list
 
 No|Paper|Method
 ---|---|---
@@ -124,4 +141,18 @@ No|Paper|Method
 
 ---
 
-### Ad selection in contextual advertising
+# Summary
+
+1. One of the two textual advertising channels on the web
+2. Supports a large swath of the web eco system
+3. Challenging from both business and tech side
+    - No clear intent
+    - Lower ctr/conversion
+    - Higher volume
+    - Share revenue with publisher
+4. Two types of ad placement mechanisms:
+    - Phrase extraction form the publisher pages
+    - IR-style matching of the page content to the ads
+    - Use of clic
+5. Industrial systems likely using a combination of technologies
+6. Space for improvement in today’s state-of-the-art 
