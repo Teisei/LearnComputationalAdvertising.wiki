@@ -79,6 +79,21 @@ cosine similarity, dot product
 - Precision: fraction of retrieved documents that are relevant;
 - Recall: proportion of relevant documents (ads) in the retrieved documents.
 
+### Phrase Extraction for Contextual Advertising
+
+- Reference: Finding Advertising Keywords on Web Pages. Wen-tau Yih et al. In Proc. of WWW 2006
+- Goal: Given a page, find phrases that are good for placing ads.
+
+##### System Architecture
+
+    0. Input: Web page;
+    1. Preprocessor: process html text;
+    2. Candidate Selector: generate candidates;
+    3. Classifier: score the candidates;
+    4. Postprocessor: score -> probability;
+    5. Output: bid phrases.
+
+
 ### Case Studies
 
 No|Paper|Method
