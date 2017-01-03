@@ -60,8 +60,35 @@ Text intentional|more|less
 
 ### Key Information Retrieval Concepts
 
+- Representation: Treat the ads as documents in IR;
+- Optimization/solution: Retrieve the ads by evaluating the query over the ad corpus.
 
-    
+##### Details:
+
+1. query = full context (content, user profile, environment, etc) => features;
+2. document = (ads)
+3. Devise a scoring function = predicates on q-features + d-features + weights;
+4. Build a search engine that produces quickly the ads that maximize the scoring function.
+
+##### One similarity measure: Vector Space Proximity
+
+cosine similarity, dot product
+
+##### Metrics
+
+- Precision: fraction of retrieved documents that are relevant;
+- Recall: proportion of relevant documents (ads) in the retrieved documents.
+
+### Case Studies
+
+No|Paper|Method
+---|---|---
+1|Find Advertising Keywords on Web Pages. Wen-tau Yih et al. In Proc. of WWW 2006| phrase extraction ad selection
+2 | Impedance coupling in content-targeted advertising. Ribero-Neto et al. In Proc of SIGIR 2005 | IR ad selection
+3 | A Semantic Approach to Contextual Advertising..Broder et al, In Proc. of SIGIR 2007 | IR ad selection
+4 | Contextual Advertising by Combining Relevance with Click Feedback. D.Chakrabarti et al. In Proc of WWW 2008 | IR ad selection using clicks
+5 | To Swing or not to Swing: Predicting when (not) to Advertise. Broder et al, CIKM 2008 | various 
+
 
 <br>
 
